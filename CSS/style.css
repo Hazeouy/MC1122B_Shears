@@ -1,0 +1,24 @@
+@charset "utf-8";
+/* CSS Document */
+body {background-color:#E8DDCA;}
+
+#Logo { float:left; }
+#Icon { float:right; }
+
+#Buttons {clear:both;border-top:solid black 1px;border-bottom:solid black 1px;}
+#Buttons a {font-family:Impact;word-spacing:30px;text-decoration-line:none;color:black;}
+
+#Buttons a:hover {color:orange;}
+
+#Title {color:orange;border-bottom:solid black 1px;}
+
+#LeftContent {float:left; width:570px}
+#RightContent {float:right; width:300px}
+
+#Footer {clear:both;}
+
+#Kotak {background-color:white; width:900px;margin:0px auto 0px auto}
+
+#Images {clear:both;border:solid black 1px;}
+
+#small_pictures {float:left; width:1000}
